@@ -24,6 +24,7 @@
 20. [draft-ietf-sidrops-rtr-yang-13](https://github.com/boucadair/IETF-Drafts-Reviews/blob/master/2026/draft-ietf-sidrops-rtr-yang-13-rev%20Med.pdf)
 21. [draft-ietf-v6ops-ipv6-only-05](https://github.com/boucadair/IETF-Drafts-Reviews/blob/master/2026/draft-ietf-v6ops-ipv6-only-05-rev%20Med.pdf)
 22. [draft-ietf-bpm-alt-mark-deployment-00](https://github.com/boucadair/IETF-Drafts-Reviews/blob/master/2026/draft-ietf-bpm-alt-mark-deployment-00-rev%20Med.pdf)
+23. [draft-ietf-iotops-iot-dns-guidelines-08](https://github.com/boucadair/IETF-Drafts-Reviews/blob/master/2026/draft-ietf-iotops-iot-dns-guidelines-08-rev%20Med.pdf)
 
 
 
